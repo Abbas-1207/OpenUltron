@@ -1,3 +1,7 @@
+# AYESHA — Ultron Mode
+
+### Abbas's own voice AI assistant for his PC
+
 <div align="center">
 
 <img src="assets/ultron-banner.png" alt="Open Ultron: the glowing red neural orb next to the word ULTRON" width="820">
