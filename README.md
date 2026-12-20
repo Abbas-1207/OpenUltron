@@ -1,4 +1,4 @@
-# AYESHA — Ultron Mode
+# AYESHA
 
 ### Abbas's own voice AI assistant for his PC
 
